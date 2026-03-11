@@ -1,0 +1,1510 @@
+{
+  "language": "en",
+  "duration": 216.94,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.09,
+      "end": 13.5,
+      "text": "Oh, no escape. Oh, I forgot about this game. Let's see what this game is. No escape, baby!",
+      "words": [
+        {
+          "word": " Oh,",
+          "start": 0.09,
+          "end": 0.39,
+          "probability": 0.232
+        },
+        {
+          "word": " no",
+          "start": 0.49,
+          "end": 0.63,
+          "probability": 0.837
+        },
+        {
+          "word": " escape.",
+          "start": 0.63,
+          "end": 1.01,
+          "probability": 0.943
+        },
+        {
+          "word": " Oh,",
+          "start": 1.19,
+          "end": 1.43,
+          "probability": 0.304
+        },
+        {
+          "word": " I",
+          "start": 1.55,
+          "end": 1.63,
+          "probability": 0.975
+        },
+        {
+          "word": " forgot",
+          "start": 1.63,
+          "end": 1.79,
+          "probability": 0.997
+        },
+        {
+          "word": " about",
+          "start": 1.79,
+          "end": 2.01,
+          "probability": 0.998
+        },
+        {
+          "word": " this",
+          "start": 2.01,
+          "end": 2.25,
+          "probability": 0.997
+        },
+        {
+          "word": " game.",
+          "start": 2.25,
+          "end": 2.49,
+          "probability": 0.994
+        },
+        {
+          "word": " Let's",
+          "start": 7.66,
+          "end": 8.02,
+          "probability": 0.735
+        },
+        {
+          "word": " see",
+          "start": 8.02,
+          "end": 8.08,
+          "probability": 0.982
+        },
+        {
+          "word": " what",
+          "start": 8.08,
+          "end": 8.58,
+          "probability": 0.85
+        },
+        {
+          "word": " this",
+          "start": 8.58,
+          "end": 8.68,
+          "probability": 0.968
+        },
+        {
+          "word": " game",
+          "start": 8.68,
+          "end": 8.88,
+          "probability": 0.983
+        },
+        {
+          "word": " is.",
+          "start": 8.88,
+          "end": 9.28,
+          "probability": 0.973
+        },
+        {
+          "word": " No",
+          "start": 12.14,
+          "end": 12.24,
+          "probability": 0.844
+        },
+        {
+          "word": " escape,",
+          "start": 12.24,
+          "end": 12.72,
+          "probability": 0.957
+        },
+        {
+          "word": " baby!",
+          "start": 13.14,
+          "end": 13.5,
+          "probability": 0.988
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 14.94,
+      "end": 23.91,
+      "text": "I forgot I had this game. That's game.",
+      "words": [
+        {
+          "word": " I",
+          "start": 14.94,
+          "end": 15.06,
+          "probability": 0.572
+        },
+        {
+          "word": " forgot",
+          "start": 15.06,
+          "end": 15.24,
+          "probability": 0.994
+        },
+        {
+          "word": " I",
+          "start": 15.24,
+          "end": 15.38,
+          "probability": 0.959
+        },
+        {
+          "word": " had",
+          "start": 15.38,
+          "end": 15.52,
+          "probability": 0.994
+        },
+        {
+          "word": " this",
+          "start": 15.52,
+          "end": 15.72,
+          "probability": 0.996
+        },
+        {
+          "word": " game.",
+          "start": 15.72,
+          "end": 15.94,
+          "probability": 0.992
+        },
+        {
+          "word": " That's",
+          "start": 23.51,
+          "end": 23.69,
+          "probability": 0.683
+        },
+        {
+          "word": " game.",
+          "start": 23.69,
+          "end": 23.91,
+          "probability": 0.845
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 24.71,
+      "end": 32.57,
+      "text": "Malacious fail. What is Malacious me? What are y'all? What is Malacious me? Probably means,",
+      "words": [
+        {
+          "word": " Malacious",
+          "start": 24.71,
+          "end": 25.11,
+          "probability": 0.427
+        },
+        {
+          "word": " fail.",
+          "start": 25.11,
+          "end": 25.51,
+          "probability": 0.801
+        },
+        {
+          "word": " What",
+          "start": 25.91,
+          "end": 26.01,
+          "probability": 0.971
+        },
+        {
+          "word": " is",
+          "start": 26.01,
+          "end": 26.15,
+          "probability": 0.828
+        },
+        {
+          "word": " Malacious",
+          "start": 26.15,
+          "end": 26.67,
+          "probability": 0.723
+        },
+        {
+          "word": " me?",
+          "start": 26.67,
+          "end": 26.95,
+          "probability": 0.497
+        },
+        {
+          "word": " What",
+          "start": 28.27,
+          "end": 28.39,
+          "probability": 0.946
+        },
+        {
+          "word": " are",
+          "start": 28.39,
+          "end": 28.47,
+          "probability": 0.328
+        },
+        {
+          "word": " y",
+          "start": 28.47,
+          "end": 28.57,
+          "probability": 0.297
+        },
+        {
+          "word": "'all?",
+          "start": 28.57,
+          "end": 28.61,
+          "probability": 0.892
+        },
+        {
+          "word": " What",
+          "start": 28.69,
+          "end": 28.91,
+          "probability": 0.857
+        },
+        {
+          "word": " is",
+          "start": 28.91,
+          "end": 29.01,
+          "probability": 0.876
+        },
+        {
+          "word": " Malacious",
+          "start": 29.01,
+          "end": 29.45,
+          "probability": 0.886
+        },
+        {
+          "word": " me?",
+          "start": 29.45,
+          "end": 29.73,
+          "probability": 0.953
+        },
+        {
+          "word": " Probably",
+          "start": 31.91,
+          "end": 32.13,
+          "probability": 0.869
+        },
+        {
+          "word": " means,",
+          "start": 32.13,
+          "end": 32.57,
+          "probability": 0.885
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 32.73,
+      "end": 46.02,
+      "text": "probably means like good at foul. Probably got to run as admin. Yo bro, what is yo bro?",
+      "words": [
+        {
+          "word": " probably",
+          "start": 32.73,
+          "end": 33.31,
+          "probability": 0.941
+        },
+        {
+          "word": " means",
+          "start": 33.87,
+          "end": 34.21,
+          "probability": 0.982
+        },
+        {
+          "word": " like",
+          "start": 34.21,
+          "end": 34.45,
+          "probability": 0.807
+        },
+        {
+          "word": " good",
+          "start": 34.45,
+          "end": 34.71,
+          "probability": 0.584
+        },
+        {
+          "word": " at",
+          "start": 34.71,
+          "end": 34.89,
+          "probability": 0.207
+        },
+        {
+          "word": " foul.",
+          "start": 34.89,
+          "end": 35.07,
+          "probability": 0.57
+        },
+        {
+          "word": " Probably",
+          "start": 39.07,
+          "end": 39.47,
+          "probability": 0.736
+        },
+        {
+          "word": " got",
+          "start": 39.47,
+          "end": 39.63,
+          "probability": 0.518
+        },
+        {
+          "word": " to",
+          "start": 39.63,
+          "end": 39.71,
+          "probability": 0.908
+        },
+        {
+          "word": " run",
+          "start": 39.71,
+          "end": 39.83,
+          "probability": 0.997
+        },
+        {
+          "word": " as",
+          "start": 39.83,
+          "end": 40.01,
+          "probability": 0.255
+        },
+        {
+          "word": " admin.",
+          "start": 40.01,
+          "end": 40.33,
+          "probability": 0.73
+        },
+        {
+          "word": " Yo",
+          "start": 44.9,
+          "end": 45.06,
+          "probability": 0.907
+        },
+        {
+          "word": " bro,",
+          "start": 45.06,
+          "end": 45.28,
+          "probability": 0.377
+        },
+        {
+          "word": " what",
+          "start": 45.48,
+          "end": 45.56,
+          "probability": 0.986
+        },
+        {
+          "word": " is",
+          "start": 45.56,
+          "end": 45.7,
+          "probability": 0.99
+        },
+        {
+          "word": " yo",
+          "start": 45.7,
+          "end": 45.86,
+          "probability": 0.761
+        },
+        {
+          "word": " bro?",
+          "start": 45.86,
+          "end": 46.02,
+          "probability": 0.944
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 46.12,
+      "end": 62.18,
+      "text": "What do be going on with these games, man? Oh, this one. I think I had to get that. Didn't show work now.",
+      "words": [
+        {
+          "word": " What",
+          "start": 46.12,
+          "end": 46.22,
+          "probability": 0.718
+        },
+        {
+          "word": " do",
+          "start": 46.22,
+          "end": 46.32,
+          "probability": 0.49
+        },
+        {
+          "word": " be",
+          "start": 46.32,
+          "end": 46.44,
+          "probability": 0.42
+        },
+        {
+          "word": " going",
+          "start": 46.44,
+          "end": 46.66,
+          "probability": 0.846
+        },
+        {
+          "word": " on",
+          "start": 46.66,
+          "end": 46.86,
+          "probability": 0.905
+        },
+        {
+          "word": " with",
+          "start": 46.86,
+          "end": 47.04,
+          "probability": 0.998
+        },
+        {
+          "word": " these",
+          "start": 47.04,
+          "end": 47.16,
+          "probability": 0.941
+        },
+        {
+          "word": " games,",
+          "start": 47.16,
+          "end": 47.5,
+          "probability": 0.601
+        },
+        {
+          "word": " man?",
+          "start": 47.7,
+          "end": 47.84,
+          "probability": 0.986
+        },
+        {
+          "word": " Oh,",
+          "start": 52.68,
+          "end": 52.84,
+          "probability": 0.944
+        },
+        {
+          "word": " this",
+          "start": 52.96,
+          "end": 53.06,
+          "probability": 0.956
+        },
+        {
+          "word": " one.",
+          "start": 53.06,
+          "end": 53.26,
+          "probability": 0.894
+        },
+        {
+          "word": " I",
+          "start": 58.72,
+          "end": 58.8,
+          "probability": 0.995
+        },
+        {
+          "word": " think",
+          "start": 58.8,
+          "end": 58.96,
+          "probability": 0.995
+        },
+        {
+          "word": " I",
+          "start": 58.96,
+          "end": 59.02,
+          "probability": 0.863
+        },
+        {
+          "word": " had",
+          "start": 59.02,
+          "end": 59.16,
+          "probability": 0.988
+        },
+        {
+          "word": " to",
+          "start": 59.16,
+          "end": 59.28,
+          "probability": 0.985
+        },
+        {
+          "word": " get",
+          "start": 59.28,
+          "end": 59.92,
+          "probability": 0.95
+        },
+        {
+          "word": " that.",
+          "start": 60.19,
+          "end": 60.55,
+          "probability": 0.997
+        },
+        {
+          "word": " Didn't",
+          "start": 61.24,
+          "end": 61.54,
+          "probability": 0.856
+        },
+        {
+          "word": " show",
+          "start": 61.54,
+          "end": 61.76,
+          "probability": 0.97
+        },
+        {
+          "word": " work",
+          "start": 61.76,
+          "end": 61.98,
+          "probability": 0.873
+        },
+        {
+          "word": " now.",
+          "start": 61.98,
+          "end": 62.18,
+          "probability": 0.963
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 62.18,
+      "end": 71.82,
+      "text": "I'm pretty sure it should work. This malware is no joke. Continue. Ooh, I'm scared.",
+      "words": [
+        {
+          "word": " I'm",
+          "start": 62.18,
+          "end": 62.72,
+          "probability": 0.498
+        },
+        {
+          "word": " pretty",
+          "start": 63.22,
+          "end": 63.32,
+          "probability": 0.946
+        },
+        {
+          "word": " sure",
+          "start": 63.32,
+          "end": 63.54,
+          "probability": 0.969
+        },
+        {
+          "word": " it",
+          "start": 63.54,
+          "end": 63.7,
+          "probability": 0.146
+        },
+        {
+          "word": " should",
+          "start": 63.7,
+          "end": 63.74,
+          "probability": 0.697
+        },
+        {
+          "word": " work.",
+          "start": 63.74,
+          "end": 64.38,
+          "probability": 0.768
+        },
+        {
+          "word": " This",
+          "start": 68.34,
+          "end": 68.78,
+          "probability": 0.491
+        },
+        {
+          "word": " malware",
+          "start": 68.78,
+          "end": 69.26,
+          "probability": 0.92
+        },
+        {
+          "word": " is",
+          "start": 69.26,
+          "end": 69.72,
+          "probability": 0.984
+        },
+        {
+          "word": " no",
+          "start": 69.72,
+          "end": 69.92,
+          "probability": 0.98
+        },
+        {
+          "word": " joke.",
+          "start": 69.92,
+          "end": 70.22,
+          "probability": 0.995
+        },
+        {
+          "word": " Continue.",
+          "start": 70.36,
+          "end": 70.68,
+          "probability": 0.886
+        },
+        {
+          "word": " Ooh,",
+          "start": 70.9,
+          "end": 71.14,
+          "probability": 0.415
+        },
+        {
+          "word": " I'm",
+          "start": 71.3,
+          "end": 71.44,
+          "probability": 0.994
+        },
+        {
+          "word": " scared.",
+          "start": 71.44,
+          "end": 71.82,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 72.42,
+      "end": 124.96,
+      "text": "Ooh, the PC restarting did my PC restarting. My pen, fuck, what the fuck? Just what?",
+      "words": [
+        {
+          "word": " Ooh,",
+          "start": 72.42,
+          "end": 72.86,
+          "probability": 0.191
+        },
+        {
+          "word": " the",
+          "start": 73.34,
+          "end": 73.66,
+          "probability": 0.722
+        },
+        {
+          "word": " PC",
+          "start": 78.58,
+          "end": 79.12,
+          "probability": 0.11
+        },
+        {
+          "word": " restarting",
+          "start": 82.72,
+          "end": 83.7,
+          "probability": 0.736
+        },
+        {
+          "word": " did",
+          "start": 83.7,
+          "end": 84.06,
+          "probability": 0.447
+        },
+        {
+          "word": " my",
+          "start": 91.43,
+          "end": 91.93,
+          "probability": 0.866
+        },
+        {
+          "word": " PC",
+          "start": 98.19,
+          "end": 98.49,
+          "probability": 0.924
+        },
+        {
+          "word": " restarting.",
+          "start": 98.49,
+          "end": 99.49,
+          "probability": 0.833
+        },
+        {
+          "word": " My",
+          "start": 99.49,
+          "end": 99.61,
+          "probability": 0.346
+        },
+        {
+          "word": " pen,",
+          "start": 114.02,
+          "end": 114.28,
+          "probability": 0.869
+        },
+        {
+          "word": " fuck,",
+          "start": 121.62,
+          "end": 122.02,
+          "probability": 0.835
+        },
+        {
+          "word": " what",
+          "start": 123.76,
+          "end": 123.92,
+          "probability": 0.918
+        },
+        {
+          "word": " the",
+          "start": 123.92,
+          "end": 124.08,
+          "probability": 0.987
+        },
+        {
+          "word": " fuck?",
+          "start": 124.08,
+          "end": 124.26,
+          "probability": 0.836
+        },
+        {
+          "word": " Just",
+          "start": 124.4,
+          "end": 124.46,
+          "probability": 0.682
+        },
+        {
+          "word": " what?",
+          "start": 124.46,
+          "end": 124.96,
+          "probability": 0.677
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 132.43,
+      "end": 154.01,
+      "text": "Oh, what? The password is death. Death. It's not the pet. Where was my password?",
+      "words": [
+        {
+          "word": " Oh,",
+          "start": 132.43,
+          "end": 132.55,
+          "probability": 0.741
+        },
+        {
+          "word": " what?",
+          "start": 132.67,
+          "end": 132.89,
+          "probability": 0.974
+        },
+        {
+          "word": " The",
+          "start": 145.64,
+          "end": 145.72,
+          "probability": 0.931
+        },
+        {
+          "word": " password",
+          "start": 145.72,
+          "end": 146.04,
+          "probability": 0.998
+        },
+        {
+          "word": " is",
+          "start": 146.04,
+          "end": 146.24,
+          "probability": 0.989
+        },
+        {
+          "word": " death.",
+          "start": 146.24,
+          "end": 146.5,
+          "probability": 0.942
+        },
+        {
+          "word": " Death.",
+          "start": 149.86,
+          "end": 150.06,
+          "probability": 0.663
+        },
+        {
+          "word": " It's",
+          "start": 152.21,
+          "end": 152.31,
+          "probability": 0.985
+        },
+        {
+          "word": " not",
+          "start": 152.31,
+          "end": 152.45,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 152.45,
+          "end": 152.59,
+          "probability": 0.877
+        },
+        {
+          "word": " pet.",
+          "start": 152.59,
+          "end": 152.77,
+          "probability": 0.404
+        },
+        {
+          "word": " Where",
+          "start": 153.17,
+          "end": 153.27,
+          "probability": 0.214
+        },
+        {
+          "word": " was",
+          "start": 153.27,
+          "end": 153.45,
+          "probability": 0.909
+        },
+        {
+          "word": " my",
+          "start": 153.45,
+          "end": 153.59,
+          "probability": 0.996
+        },
+        {
+          "word": " password?",
+          "start": 153.59,
+          "end": 154.01,
+          "probability": 0.974
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 155.7,
+      "end": 164.58,
+      "text": "It's death. It's not death. D-E-A-T-H. It's not death. I forgot my password. Yo, tell us my password.",
+      "words": [
+        {
+          "word": " It's",
+          "start": 155.7,
+          "end": 156.0,
+          "probability": 0.938
+        },
+        {
+          "word": " death.",
+          "start": 156.0,
+          "end": 156.24,
+          "probability": 0.959
+        },
+        {
+          "word": " It's",
+          "start": 156.42,
+          "end": 156.56,
+          "probability": 0.996
+        },
+        {
+          "word": " not",
+          "start": 156.56,
+          "end": 156.74,
+          "probability": 0.998
+        },
+        {
+          "word": " death.",
+          "start": 156.74,
+          "end": 157.26,
+          "probability": 0.815
+        },
+        {
+          "word": " D",
+          "start": 158.37,
+          "end": 158.57,
+          "probability": 0.409
+        },
+        {
+          "word": "-E",
+          "start": 158.57,
+          "end": 158.91,
+          "probability": 0.802
+        },
+        {
+          "word": "-A",
+          "start": 158.91,
+          "end": 159.11,
+          "probability": 0.898
+        },
+        {
+          "word": "-T",
+          "start": 159.11,
+          "end": 159.33,
+          "probability": 0.992
+        },
+        {
+          "word": "-H.",
+          "start": 159.33,
+          "end": 159.73,
+          "probability": 0.928
+        },
+        {
+          "word": " It's",
+          "start": 161.78,
+          "end": 162.22,
+          "probability": 0.993
+        },
+        {
+          "word": " not",
+          "start": 162.22,
+          "end": 162.38,
+          "probability": 0.995
+        },
+        {
+          "word": " death.",
+          "start": 162.38,
+          "end": 162.7,
+          "probability": 0.851
+        },
+        {
+          "word": " I",
+          "start": 162.84,
+          "end": 162.92,
+          "probability": 0.99
+        },
+        {
+          "word": " forgot",
+          "start": 162.92,
+          "end": 163.08,
+          "probability": 0.989
+        },
+        {
+          "word": " my",
+          "start": 163.08,
+          "end": 163.26,
+          "probability": 0.99
+        },
+        {
+          "word": " password.",
+          "start": 163.26,
+          "end": 163.64,
+          "probability": 0.992
+        },
+        {
+          "word": " Yo,",
+          "start": 163.8,
+          "end": 163.86,
+          "probability": 0.717
+        },
+        {
+          "word": " tell",
+          "start": 163.88,
+          "end": 164.0,
+          "probability": 0.79
+        },
+        {
+          "word": " us",
+          "start": 164.0,
+          "end": 164.1,
+          "probability": 0.783
+        },
+        {
+          "word": " my",
+          "start": 164.1,
+          "end": 164.24,
+          "probability": 0.945
+        },
+        {
+          "word": " password.",
+          "start": 164.24,
+          "end": 164.58,
+          "probability": 0.992
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 166.2,
+      "end": 175.38,
+      "text": "Reset password. What? I forgot my password. Tell us my password. Death and caps. Okay, okay.",
+      "words": [
+        {
+          "word": " Reset",
+          "start": 166.2,
+          "end": 166.98,
+          "probability": 0.435
+        },
+        {
+          "word": " password.",
+          "start": 166.98,
+          "end": 167.4,
+          "probability": 0.901
+        },
+        {
+          "word": " What?",
+          "start": 168.89,
+          "end": 169.33,
+          "probability": 0.81
+        },
+        {
+          "word": " I",
+          "start": 170.11,
+          "end": 170.55,
+          "probability": 0.627
+        },
+        {
+          "word": " forgot",
+          "start": 171.34,
+          "end": 171.58,
+          "probability": 0.882
+        },
+        {
+          "word": " my",
+          "start": 171.58,
+          "end": 171.74,
+          "probability": 0.954
+        },
+        {
+          "word": " password.",
+          "start": 171.74,
+          "end": 172.16,
+          "probability": 0.985
+        },
+        {
+          "word": " Tell",
+          "start": 172.38,
+          "end": 172.48,
+          "probability": 0.971
+        },
+        {
+          "word": " us",
+          "start": 172.48,
+          "end": 172.6,
+          "probability": 0.906
+        },
+        {
+          "word": " my",
+          "start": 172.6,
+          "end": 172.74,
+          "probability": 0.919
+        },
+        {
+          "word": " password.",
+          "start": 172.74,
+          "end": 173.18,
+          "probability": 0.996
+        },
+        {
+          "word": " Death",
+          "start": 174.2,
+          "end": 174.34,
+          "probability": 0.728
+        },
+        {
+          "word": " and",
+          "start": 174.34,
+          "end": 174.52,
+          "probability": 0.637
+        },
+        {
+          "word": " caps.",
+          "start": 174.52,
+          "end": 174.72,
+          "probability": 0.507
+        },
+        {
+          "word": " Okay,",
+          "start": 174.94,
+          "end": 175.14,
+          "probability": 0.827
+        },
+        {
+          "word": " okay.",
+          "start": 175.18,
+          "end": 175.38,
+          "probability": 0.975
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 177.51,
+      "end": 185.64,
+      "text": "Thank y'all. Thank y'all. I love y'all boys. I love y'all boys.",
+      "words": [
+        {
+          "word": " Thank",
+          "start": 177.51,
+          "end": 177.87,
+          "probability": 0.986
+        },
+        {
+          "word": " y",
+          "start": 177.87,
+          "end": 178.01,
+          "probability": 0.758
+        },
+        {
+          "word": "'all.",
+          "start": 178.01,
+          "end": 178.07,
+          "probability": 0.973
+        },
+        {
+          "word": " Thank",
+          "start": 178.17,
+          "end": 178.27,
+          "probability": 0.959
+        },
+        {
+          "word": " y",
+          "start": 178.27,
+          "end": 178.49,
+          "probability": 0.942
+        },
+        {
+          "word": "'all.",
+          "start": 178.49,
+          "end": 178.55,
+          "probability": 0.995
+        },
+        {
+          "word": " I",
+          "start": 178.65,
+          "end": 178.99,
+          "probability": 0.126
+        },
+        {
+          "word": " love",
+          "start": 178.99,
+          "end": 178.99,
+          "probability": 0.717
+        },
+        {
+          "word": " y",
+          "start": 178.99,
+          "end": 179.01,
+          "probability": 0.939
+        },
+        {
+          "word": "'all",
+          "start": 179.01,
+          "end": 182.09,
+          "probability": 0.998
+        },
+        {
+          "word": " boys.",
+          "start": 182.3,
+          "end": 182.94,
+          "probability": 0.888
+        },
+        {
+          "word": " I",
+          "start": 183.14,
+          "end": 183.28,
+          "probability": 0.56
+        },
+        {
+          "word": " love",
+          "start": 183.28,
+          "end": 184.08,
+          "probability": 0.951
+        },
+        {
+          "word": " y",
+          "start": 185.12,
+          "end": 185.3,
+          "probability": 0.951
+        },
+        {
+          "word": "'all",
+          "start": 185.3,
+          "end": 185.4,
+          "probability": 0.997
+        },
+        {
+          "word": " boys.",
+          "start": 185.4,
+          "end": 185.64,
+          "probability": 0.97
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 186.86,
+      "end": 202.57,
+      "text": "Thank y'all. Let's get right. I like that. I like that. I like that. I like that.",
+      "words": [
+        {
+          "word": " Thank",
+          "start": 186.86,
+          "end": 187.2,
+          "probability": 0.346
+        },
+        {
+          "word": " y",
+          "start": 187.2,
+          "end": 187.52,
+          "probability": 0.978
+        },
+        {
+          "word": "'all.",
+          "start": 187.52,
+          "end": 187.68,
+          "probability": 0.998
+        },
+        {
+          "word": " Let's",
+          "start": 188.63,
+          "end": 188.97,
+          "probability": 0.813
+        },
+        {
+          "word": " get",
+          "start": 188.97,
+          "end": 189.11,
+          "probability": 0.993
+        },
+        {
+          "word": " right.",
+          "start": 189.11,
+          "end": 189.41,
+          "probability": 0.869
+        },
+        {
+          "word": " I",
+          "start": 194.91,
+          "end": 195.35,
+          "probability": 0.233
+        },
+        {
+          "word": " like",
+          "start": 195.84,
+          "end": 197.98,
+          "probability": 0.925
+        },
+        {
+          "word": " that.",
+          "start": 200.85,
+          "end": 201.05,
+          "probability": 0.985
+        },
+        {
+          "word": " I",
+          "start": 201.15,
+          "end": 201.17,
+          "probability": 0.972
+        },
+        {
+          "word": " like",
+          "start": 201.17,
+          "end": 201.81,
+          "probability": 0.969
+        },
+        {
+          "word": " that.",
+          "start": 201.81,
+          "end": 202.01,
+          "probability": 0.982
+        },
+        {
+          "word": " I",
+          "start": 202.09,
+          "end": 202.09,
+          "probability": 0.971
+        },
+        {
+          "word": " like",
+          "start": 202.09,
+          "end": 202.09,
+          "probability": 0.782
+        },
+        {
+          "word": " that.",
+          "start": 202.09,
+          "end": 202.09,
+          "probability": 0.98
+        },
+        {
+          "word": " I",
+          "start": 202.13,
+          "end": 202.15,
+          "probability": 0.948
+        },
+        {
+          "word": " like",
+          "start": 202.15,
+          "end": 202.33,
+          "probability": 0.622
+        },
+        {
+          "word": " that.",
+          "start": 202.33,
+          "end": 202.57,
+          "probability": 0.987
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 203.06,
+      "end": 207.42,
+      "text": "Duh for me saying that, yeah, yeah, yeah, yeah. Yo, why is it not yo, bro? Is it glitch?",
+      "words": [
+        {
+          "word": " Duh",
+          "start": 203.06,
+          "end": 203.38,
+          "probability": 0.22
+        },
+        {
+          "word": " for",
+          "start": 203.38,
+          "end": 203.54,
+          "probability": 0.67
+        },
+        {
+          "word": " me",
+          "start": 203.54,
+          "end": 203.66,
+          "probability": 0.981
+        },
+        {
+          "word": " saying",
+          "start": 203.66,
+          "end": 203.9,
+          "probability": 0.2
+        },
+        {
+          "word": " that,",
+          "start": 203.9,
+          "end": 204.04,
+          "probability": 0.32
+        },
+        {
+          "word": " yeah,",
+          "start": 204.1,
+          "end": 204.24,
+          "probability": 0.809
+        },
+        {
+          "word": " yeah,",
+          "start": 204.28,
+          "end": 204.48,
+          "probability": 0.977
+        },
+        {
+          "word": " yeah,",
+          "start": 204.62,
+          "end": 204.62,
+          "probability": 0.983
+        },
+        {
+          "word": " yeah.",
+          "start": 204.62,
+          "end": 205.06,
+          "probability": 0.966
+        },
+        {
+          "word": " Yo,",
+          "start": 205.62,
+          "end": 205.9,
+          "probability": 0.333
+        },
+        {
+          "word": " why",
+          "start": 206.06,
+          "end": 206.1,
+          "probability": 0.865
+        },
+        {
+          "word": " is",
+          "start": 206.1,
+          "end": 206.2,
+          "probability": 0.399
+        },
+        {
+          "word": " it",
+          "start": 206.2,
+          "end": 206.26,
+          "probability": 0.769
+        },
+        {
+          "word": " not",
+          "start": 206.26,
+          "end": 206.4,
+          "probability": 0.909
+        },
+        {
+          "word": " yo,",
+          "start": 206.4,
+          "end": 206.66,
+          "probability": 0.696
+        },
+        {
+          "word": " bro?",
+          "start": 206.78,
+          "end": 206.86,
+          "probability": 0.968
+        },
+        {
+          "word": " Is",
+          "start": 207.06,
+          "end": 207.06,
+          "probability": 0.967
+        },
+        {
+          "word": " it",
+          "start": 207.06,
+          "end": 207.18,
+          "probability": 0.7
+        },
+        {
+          "word": " glitch?",
+          "start": 207.18,
+          "end": 207.42,
+          "probability": 0.942
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 210.98,
+      "end": 213.88,
+      "text": "I'm not the beach I last, bro. The password is it great.",
+      "words": [
+        {
+          "word": " I'm",
+          "start": 210.98,
+          "end": 211.2,
+          "probability": 0.978
+        },
+        {
+          "word": " not",
+          "start": 211.2,
+          "end": 211.28,
+          "probability": 0.797
+        },
+        {
+          "word": " the",
+          "start": 211.28,
+          "end": 211.42,
+          "probability": 0.969
+        },
+        {
+          "word": " beach",
+          "start": 211.42,
+          "end": 211.64,
+          "probability": 0.664
+        },
+        {
+          "word": " I",
+          "start": 211.64,
+          "end": 211.78,
+          "probability": 0.593
+        },
+        {
+          "word": " last,",
+          "start": 211.78,
+          "end": 212.04,
+          "probability": 0.891
+        },
+        {
+          "word": " bro.",
+          "start": 212.12,
+          "end": 212.2,
+          "probability": 0.985
+        },
+        {
+          "word": " The",
+          "start": 212.72,
+          "end": 212.9,
+          "probability": 0.926
+        },
+        {
+          "word": " password",
+          "start": 212.9,
+          "end": 213.26,
+          "probability": 0.838
+        },
+        {
+          "word": " is",
+          "start": 213.26,
+          "end": 213.48,
+          "probability": 0.955
+        },
+        {
+          "word": " it",
+          "start": 213.48,
+          "end": 213.58,
+          "probability": 0.353
+        },
+        {
+          "word": " great.",
+          "start": 213.58,
+          "end": 213.88,
+          "probability": 0.352
+        }
+      ]
+    }
+  ]
+}

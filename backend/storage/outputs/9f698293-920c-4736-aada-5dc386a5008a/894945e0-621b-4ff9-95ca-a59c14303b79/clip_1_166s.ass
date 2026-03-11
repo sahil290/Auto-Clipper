@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H00FFFFFF,&H0000FFFF,&H00000000,&HFF000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.35,Karaoke,,0,0,0,,{\kf78}Reset {\kf42}password. {\kf44}What? {\kf44}I
+Dialogue: 0,0:00:05.14,0:00:06.28,Karaoke,,0,0,0,,{\kf24}forgot {\kf16}my {\kf42}password. {\kf10}Tell
+Dialogue: 0,0:00:06.28,0:00:08.14,Karaoke,,0,0,0,,{\kf12}us {\kf14}my {\kf44}password. {\kf14}Death
+Dialogue: 0,0:00:08.14,0:00:09.18,Karaoke,,0,0,0,,{\kf18}and {\kf20}caps. {\kf20}Okay, {\kf20}okay.
+Dialogue: 0,0:00:11.31,0:00:12.07,Karaoke,,0,0,0,,{\kf36}Thank {\kf14}y {\kf6}'all. {\kf10}Thank
+Dialogue: 0,0:00:12.07,0:00:12.79,Karaoke,,0,0,0,,{\kf22}y {\kf6}'all. {\kf34}I {\kf0}love
+Dialogue: 0,0:00:12.79,0:00:17.08,Karaoke,,0,0,0,,{\kf2}y {\kf308}'all {\kf64}boys. {\kf14}I
+Dialogue: 0,0:00:17.08,0:00:19.44,Karaoke,,0,0,0,,{\kf80}love {\kf18}y {\kf10}'all {\kf24}boys.
+Dialogue: 0,0:00:20.66,0:00:22.77,Karaoke,,0,0,0,,{\kf34}Thank {\kf32}y {\kf16}'all. {\kf34}Let's
+Dialogue: 0,0:00:22.77,0:00:31.78,Karaoke,,0,0,0,,{\kf14}get {\kf30}right. {\kf44}I {\kf214}like
+Dialogue: 0,0:00:34.65,0:00:35.81,Karaoke,,0,0,0,,{\kf20}that. {\kf2}I {\kf64}like {\kf20}that.
+Dialogue: 0,0:00:35.89,0:00:35.95,Karaoke,,0,0,0,,{\kf0}I {\kf0}like {\kf0}that. {\kf2}I
+Dialogue: 0,0:00:35.95,0:00:37.34,Karaoke,,0,0,0,,{\kf18}like {\kf24}that. {\kf32}Duh {\kf16}for
+Dialogue: 0,0:00:37.34,0:00:38.04,Karaoke,,0,0,0,,{\kf12}me {\kf24}saying {\kf14}that, {\kf14}yeah,
+Dialogue: 0,0:00:38.08,0:00:39.70,Karaoke,,0,0,0,,{\kf20}yeah, {\kf0}yeah, {\kf44}yeah. {\kf28}Yo,
+Dialogue: 0,0:00:39.86,0:00:40.20,Karaoke,,0,0,0,,{\kf4}why {\kf10}is {\kf6}it {\kf14}not
+Dialogue: 0,0:00:40.20,0:00:40.98,Karaoke,,0,0,0,,{\kf26}yo, {\kf8}bro? {\kf0}Is {\kf12}it
+Dialogue: 0,0:00:40.98,0:00:41.22,Karaoke,,0,0,0,,{\kf24}glitch?
